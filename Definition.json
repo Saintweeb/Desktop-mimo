@@ -1,0 +1,12 @@
+{
+        "NodeSet": {
+          "requireauthentication": true,
+          "datapluginname": "SqLiteData",
+          "root": {
+            "read": {
+              "select": {}
+            },
+            "children": []
+          }
+        }
+      }
